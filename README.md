@@ -57,17 +57,14 @@ Contributions: see [CONTRIBUTING.md](https://github.com/GeiserX/ePubLangMerger/b
 
 ## Support this project
 
-**Disclosure.** The hosting links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
+Some links below are referral links — using them supports this project at no extra cost to you.
 
-- Get [20% off your first eligible Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
-- Get [$20 in Railway starter credit](https://railway.com?referralCode=QfZlHJ) when you sign up through the link and upgrade to a paid plan.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Docker-ready Linux VPS to host the web app.
+- [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan, to run the Docker image with no server to look after.
+- More offers: [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+- [CashPilot](https://github.com/GeiserX/CashPilot) runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
 
-[CashPilot](https://github.com/GeiserX/CashPilot) can earn passive income by running apps on a machine you already have.
-Earnings depend on your country, ISP and hardware. CashPilot's referral links also support GeiserX projects.
-
-Find more offers in the [GeiserX referral directory](https://geiserx.github.io/referrals/).
-
-Star the project on GitHub or give directly through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
