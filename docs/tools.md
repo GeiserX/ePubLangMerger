@@ -4,7 +4,7 @@ Tools and discounts that pair well with ePubLangMerger.
 
 ## Hosting
 
-- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Docker-ready Linux VPS to host the web app; **up to 20% off** your first 12+ month plan (code `ZETQINFOOMAB`).
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Docker-ready Linux VPS to host the web app; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
 - **[Railway](https://railway.com?referralCode=QfZlHJ)** — run the Docker image with no server to look after; **$20 credit** when you upgrade to a paid plan.
 
 ## More from GeiserX
