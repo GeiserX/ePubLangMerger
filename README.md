@@ -36,7 +36,7 @@ curl -fsSLO https://raw.githubusercontent.com/GeiserX/ePubLangMerger/main/docker
 docker compose up -d
 ```
 
-Open http://localhost:3838. Manual install without Docker: [getting started](https://geiserx.github.io/ePubLangMerger/getting-started/#manual-installation-without-docker).
+Open the local web UI at `http://localhost:3838`. Manual install without Docker: [getting started](https://geiserx.github.io/ePubLangMerger/getting-started/#manual-installation-without-docker).
 
 ## Documentation
 
@@ -54,6 +54,20 @@ Contributions: see [CONTRIBUTING.md](https://github.com/GeiserX/ePubLangMerger/b
 
 - [AskePub](https://github.com/GeiserX/AskePub): Telegram bot that annotates ePubs with GPT-4
 - [epub-and-vtt-to-llm](https://github.com/GeiserX/epub-and-vtt-to-llm): fine-tunes LLMs on ePub and subtitle text
+
+## Support this project
+
+**Disclosure.** The links below are affiliate links. The maintainer may earn a commission at no extra cost to you.
+
+- Get [20% off your first eligible Hostinger VPS plan](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB) with code `ZETQINFOOMAB`.
+- Get [$20 in Railway starter credit](https://railway.com?referralCode=QfZlHJ) when you sign up through the link and upgrade to a paid plan.
+
+[CashPilot](https://github.com/GeiserX/CashPilot) can earn passive income by running apps on a machine you already have.
+Earnings depend on your country, ISP and hardware. CashPilot's referral links also support GeiserX projects.
+
+Find more offers in the [GeiserX referral directory](https://geiserx.github.io/referrals/).
+
+Star the project on GitHub or give directly through [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
