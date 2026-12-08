@@ -55,16 +55,16 @@ Contributions: see [CONTRIBUTING.md](https://github.com/GeiserX/ePubLangMerger/b
 - [AskePub](https://github.com/GeiserX/AskePub): Telegram bot that annotates ePubs with GPT-4
 - [epub-and-vtt-to-llm](https://github.com/GeiserX/epub-and-vtt-to-llm): fine-tunes LLMs on ePub and subtitle text
 
-## Support this project
+## Useful tools & discounts
 
-Some links below are referral links — using them supports this project at no extra cost to you.
+If you want to host the web app for yourself or your family:
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): up to 20% off your first 12+ month plan, for a Docker-ready Linux VPS to host the web app.
-- [Railway](https://railway.com?referralCode=QfZlHJ): $20 credit when you upgrade to a paid plan, to run the Docker image with no server to look after.
-- More offers: [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
-- [CashPilot](https://github.com/GeiserX/CashPilot) runs passive-income apps on hardware you already have. What it earns depends on your country, ISP and hardware.
+- **[Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB)** — a Docker-ready Linux VPS to host the web app; **up to 20% off** your first 12+ month plan (new customers, code `ZETQINFOOMAB`).
+- **[Railway](https://railway.com?referralCode=QfZlHJ)** — run the Docker image with no server to look after; **$20 credit** when you upgrade to a paid plan.
+- **[CashPilot](https://github.com/GeiserX/CashPilot)** — another project by the same author: a self-hosted dashboard that puts idle homelab hardware to work.
+- More tools and discounts across GeiserX projects: **[geiserx.github.io/referrals](https://geiserx.github.io/referrals/)**.
 
-A star on GitHub helps other people find the project. You can also back the work on [GitHub Sponsors](https://github.com/sponsors/geiserx) or [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+<sub>Some links above may be affiliate links — if you use them, the author may earn a small commission at no extra cost to you, which helps keep this project maintained. Direct support: [GitHub Sponsors](https://github.com/sponsors/geiserx) · [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).</sub>
 
 ## License
 

@@ -83,9 +83,9 @@ hide:
 - Running the tests, building the image and releasing: [Development](development.md).
 - Other ePub tools: [AskePub](https://github.com/GeiserX/AskePub), a Telegram bot that annotates ePubs with GPT-4, and [epub-and-vtt-to-llm](https://github.com/GeiserX/epub-and-vtt-to-llm), which fine-tunes LLMs on ePub and subtitle text.
 
-## Support this project
+## Useful tools & discounts
 
-See [Support this project](support.md) for hosting offers and ways to fund development.
+A VPS or a managed service to host the web app, and other tools from the same author: see [Tools & Discounts](tools.md).
 
 ## License
 
