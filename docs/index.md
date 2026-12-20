@@ -81,7 +81,7 @@ hide:
 - A security problem: follow the [security policy](https://github.com/GeiserX/ePubLangMerger/blob/main/SECURITY.md), never a public issue.
 - What changed between versions: the [releases on GitHub](https://github.com/GeiserX/ePubLangMerger/releases).
 - Running the tests, building the image and releasing: [Development](development.md).
-- Other ePub tools: [AskePub](https://github.com/GeiserX/AskePub), a Telegram bot that annotates ePubs with GPT-4, and [epub-and-vtt-to-llm](https://github.com/GeiserX/epub-and-vtt-to-llm), which fine-tunes LLMs on ePub and subtitle text.
+- Other ePub tools: [AskePub](https://github.com/GeiserX/AskePub), a Telegram bot that annotates ePubs with GPT-4, and [epub-vtt-finetune](https://github.com/GeiserX/epub-vtt-finetune), which fine-tunes LLMs on ePub and subtitle text.
 
 ## Useful tools & discounts
 

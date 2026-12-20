@@ -53,7 +53,7 @@ Contributions: see [CONTRIBUTING.md](https://github.com/GeiserX/ePubLangMerger/b
 ## Related projects
 
 - [AskePub](https://github.com/GeiserX/AskePub): Telegram bot that annotates ePubs with GPT-4
-- [epub-and-vtt-to-llm](https://github.com/GeiserX/epub-and-vtt-to-llm): fine-tunes LLMs on ePub and subtitle text
+- [epub-vtt-finetune](https://github.com/GeiserX/epub-vtt-finetune): fine-tunes LLMs on ePub and subtitle text
 
 ## Useful tools & discounts
 
