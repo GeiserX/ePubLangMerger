@@ -1,3 +1,8 @@
+---
+title: "How ePub extraction, XHTML merging, and zipping work"
+description: "See the four merge steps: unzipping OEBPS/*.xhtml chapters, parsing XML DOM trees, inserting <p> and <h1>–<h5> with _2 IDs, and re-zipping with Rcompression."
+---
+
 # How it works
 
 1. **Extract.** The app unzips both ePub files to reach their XHTML chapter files (in `OEBPS/`).

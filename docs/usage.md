@@ -1,3 +1,8 @@
+---
+title: "Merge ePubs in the web UI or batch CLI script"
+description: "Upload two language editions in the Shiny web UI, run Rscript script.R for batch merges, and understand how Title_LangCode.epub naming creates output files."
+---
+
 # Usage
 
 ## Web UI

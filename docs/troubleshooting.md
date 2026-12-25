@@ -1,3 +1,8 @@
+---
+title: "Fix drifted chapters, missing text, and cached outputs"
+description: "Resolve mismatched OEBPS/*.xhtml chapter counts, positional paragraph drift, unmerged list or table text, session output-name caching, and OPF metadata."
+---
+
 # Troubleshooting
 
 ## Chapters are missing or paired with the wrong chapter
