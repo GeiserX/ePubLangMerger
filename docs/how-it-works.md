@@ -1,6 +1,6 @@
 ---
 title: "How ePub extraction, XHTML merging, and zipping work"
-description: "See the four merge steps: unzipping OEBPS/*.xhtml chapters, parsing XML DOM trees, inserting <p> and <h1>–<h5> with _2 IDs, and re-zipping with Rcompression."
+description: "See the four merge steps: unzip the OEBPS/*.xhtml chapters, parse the XML, add each paragraph and heading of the second language, and zip with Rcompression."
 ---
 
 # How it works
