@@ -1,3 +1,8 @@
+---
+title: "Develop locally, run testthat, build Docker, and release"
+description: "Run the Shiny app from source, execute testthat tests for utils.R, build the rocker/shiny Docker image, tag releases for Docker Hub, and build Zensical docs."
+---
+
 # Development
 
 ## Run from a checkout

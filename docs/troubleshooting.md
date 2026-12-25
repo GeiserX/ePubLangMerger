@@ -1,3 +1,8 @@
+---
+title: "Fix drifted chapters, missing text, and cached outputs"
+description: "Fix mismatched chapter counts, paragraph drift, cached output names and OPF metadata, and see why text in lists and tables is not merged by the tool."
+---
+
 # Troubleshooting
 
 ## Chapters are missing or paired with the wrong chapter

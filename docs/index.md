@@ -1,4 +1,6 @@
 ---
+title: "Merge two ePub books into one bilingual ebook"
+description: "R/Shiny web app and CLI script that interleave paragraphs and headings from two single-language ePub files into one bilingual ebook for parallel reading."
 hide:
   - navigation
 ---

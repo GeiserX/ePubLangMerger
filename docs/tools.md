@@ -1,3 +1,8 @@
+---
+title: "VPS and Docker hosting discounts for bilingual ePub apps"
+description: "Hosting for the ePub merger's Docker container on a Hostinger VPS or Railway, with referral discounts, companion projects and ways to support the project."
+---
+
 # Useful tools & discounts
 
 Tools and discounts that pair well with ePubLangMerger.

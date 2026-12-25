@@ -1,3 +1,8 @@
+---
+title: "Install with Docker Compose or R and Shiny"
+description: "Run the linux/amd64 Docker image on port 3838 with docker compose, or install R 4.x with shiny, XML, stringr, and Rcompression from GitHub to run locally."
+---
+
 # Getting started
 
 ## Prerequisites
